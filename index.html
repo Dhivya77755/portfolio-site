@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Portfolio | Full Stack Developer</title>
+  <link rel="stylesheet" href="styles/main.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav>
+    <div class="logo">Dev<span>Folio</span></div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-content">
+<h1>Hi, I'm <span>Dhivya R</span> 👋</h1>
+      <p class="tagline">Full Stack Developer | <span>Building Web Apps with Passion</span></p>
+      <div class="hero-buttons">
+        <a href="about.html" class="btn btn-primary">About Me</a>
+        <a href="contact.html" class="btn btn-outline">Contact Me</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="skills-section">
+    <h2 class="section-title">My <span>Skills</span></h2>
+    <div class="divider"></div>
+    <p class="section-subtitle">Technologies I work with</p>
+    <div class="skills-grid">
+      <div class="skill-card">
+        <div class="skill-icon">🌐</div>
+        <h3>HTML & CSS</h3>
+        <p>Semantic HTML5, Flexbox, Grid, Responsive Design</p>
+      </div>
+      <div class="skill-card">
+        <div class="skill-icon">⚡</div>
+        <h3>JavaScript</h3>
+        <p>ES6+, DOM Manipulation, Async/Await, APIs</p>
+      </div>
+      <div class="skill-card">
+        <div class="skill-icon">⚛️</div>
+        <h3>React.js</h3>
+        <p>Components, Hooks, State Management, Router</p>
+      </div>
+      <div class="skill-card">
+        <div class="skill-icon">🖥️</div>
+        <h3>Node.js</h3>
+        <p>Express.js, REST APIs, Authentication, JWT</p>
+      </div>
+      <div class="skill-card">
+        <div class="skill-icon">🗄️</div>
+        <h3>MongoDB</h3>
+        <p>NoSQL Database, Mongoose ODM, CRUD Operations</p>
+      </div>
+      <div class="skill-card">
+        <div class="skill-icon">🔧</div>
+        <h3>Git & GitHub</h3>
+        <p>Version Control, Branching, Pull Requests</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section>
+    <h2 class="section-title">Featured <span>Projects</span></h2>
+    <div class="divider"></div>
+    <p class="section-subtitle">Some things I've built</p>
+    <div class="projects-grid">
+      <div class="project-card">
+        <div class="project-img">📝</div>
+        <div class="project-info">
+          <h3>TaskFlow App</h3>
+          <p>A full-stack task management application with user authentication and real-time updates.</p>
+          <div class="project-tags">
+            <span class="tag">React</span>
+            <span class="tag">Node.js</span>
+            <span class="tag">MongoDB</span>
+          </div>
+        </div>
+      </div>
+      <div class="project-card">
+        <div class="project-img">🛒</div>
+        <div class="project-info">
+          <h3>E-Commerce Site</h3>
+          <p>A responsive online store with product listings, cart functionality and checkout.</p>
+          <div class="project-tags">
+            <span class="tag">HTML</span>
+            <span class="tag">CSS</span>
+            <span class="tag">JavaScript</span>
+          </div>
+        </div>
+      </div>
+      <div class="project-card">
+        <div class="project-img">🌤️</div>
+        <div class="project-info">
+          <h3>Weather Dashboard</h3>
+          <p>Real-time weather app using OpenWeatherMap API with location-based forecasts.</p>
+          <div class="project-tags">
+            <span class="tag">JavaScript</span>
+            <span class="tag">API</span>
+            <span class="tag">CSS</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+<p>© 2025 DevFolio — Built with ❤️ by <a href="about.html">Dhivya R</a></p>
+  <script>
+    function toggleMenu() {
+      const nav = document.getElementById('navLinks');
+      nav.classList.toggle('open');
+    }
+  </script>
+</body>
+</html>
